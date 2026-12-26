@@ -33,6 +33,11 @@ omarchy hyprland corners rounded
 
 To undo them, open Appearance in the Omarchy menu and pick what you had before.
 
+<img src="docs/menu.webp" width="60%" alt="The Omarchy menu as frosted glass over the glass-chip wallpaper">
+
+The menu with Glassy Windows and the Foot setting below. The screen dims while it
+is open.
+
 ### Blur the terminals too
 
 Glassy Windows alone does not blur Foot, Omarchy's default terminal: Foot's own
@@ -57,6 +62,11 @@ From [GNOME Backgrounds](https://gitlab.gnome.org/GNOME/gnome-backgrounds) 51.0.
 (dark variants), licensed
 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
+<img src="docs/wallpaper-1.webp" width="24%" alt="glass-chip: glass petals on black">
+<img src="docs/wallpaper-2.webp" width="24%" alt="amber: a soft red, violet and blue gradient">
+<img src="docs/wallpaper-3.webp" width="24%" alt="sheet: violet ribbons on deep blue">
+<img src="docs/wallpaper-4.webp" width="24%" alt="blobs: layered red and plum waves">
+
 | File | Title | Author | Changes |
 | --- | --- | --- | --- |
 | `1-glass-chip.webp` | glass-chip | Jakub Steiner, 2024 | Converted to WebP, resized |
@@ -64,7 +74,8 @@ From [GNOME Backgrounds](https://gitlab.gnome.org/GNOME/gnome-backgrounds) 51.0.
 | `3-sheet.webp` | sheet | Jakub Steiner, 2024 | Converted to WebP, resized |
 | `4-blobs.webp` | blobs | Jakub Steiner, 2022 | Rendered from SVG to WebP |
 
-The converted files stay under CC BY-SA 3.0.
+The converted files, their thumbnails and the screenshots that show them stay
+under CC BY-SA 3.0.
 
 ## License
 
