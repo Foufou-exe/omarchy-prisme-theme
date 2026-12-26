@@ -1,8 +1,8 @@
 # Prisme
 
 A dark glass theme for [Omarchy](https://omarchy.org): clear system colours, a
-thin light rim around windows and menus, and four abstract wallpapers. Includes
-a VS Code colour theme.
+thin light rim around windows and menus, and four abstract wallpapers, the first
+with a short intro video. Includes a VS Code colour theme.
 
 ![Prisme with glass on: four terminals around the glass-chip wallpaper, showing code, a system monitor, the palette and a git log](preview.png)
 
@@ -73,9 +73,13 @@ From [GNOME Backgrounds](https://gitlab.gnome.org/GNOME/gnome-backgrounds) 51.0.
 | `2-amber.webp` | amber | David Lapshin, 2023 | Converted to WebP, resized |
 | `3-sheet.webp` | sheet | Jakub Steiner, 2024 | Converted to WebP, resized |
 | `4-blobs.webp` | blobs | Jakub Steiner, 2022 | Rendered from SVG to WebP |
+| `intros/1-glass-chip.mp4` | glass-chip | Jakub Steiner, 2024 | Animated: colour channels split and rejoin, fade and zoom |
 
-The converted files, their thumbnails and the screenshots that show them stay
-under CC BY-SA 3.0.
+The intro lasts three seconds. With animations on, Omarchy plays it at login and
+when you switch to Prisme.
+
+The converted files, the intro, their thumbnails and the screenshots that show
+them stay under CC BY-SA 3.0.
 
 ## License
 
