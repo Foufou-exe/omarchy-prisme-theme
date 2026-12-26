@@ -19,7 +19,7 @@ omarchy theme install https://github.com/Foufou-exe/omarchy-prisme-theme
 
 A theme installed from a repository cannot turn blur on. With these two
 Omarchy settings, menus are blurred and windows become see-through. Terminals
-are see-through but not blurred.
+may be see-through without blur.
 
 ```bash
 omarchy hyprland window transparency glassy
