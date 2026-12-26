@@ -4,10 +4,11 @@ A dark glass theme for [Omarchy](https://omarchy.org): clear system colours, a
 thin light rim around windows and menus, and four abstract wallpapers. Includes
 a VS Code colour theme.
 
-![Prisme with Glassy Windows on: two terminals over the glass-chip wallpaper](preview.png)
+![Prisme with glass on: four terminals around the glass-chip wallpaper, showing code, a system monitor, the palette and a git log](preview.png)
 
-Taken with Glassy Windows on. The top bar, the rounded corners and the window
-title bars shown here are not part of the theme.
+Taken with Glassy Windows on and the [Foot setting](#blur-the-terminals-too)
+below. The top bar, the rounded corners and the window title bars shown here are
+not part of the theme.
 
 ## Install
 
@@ -18,8 +19,7 @@ omarchy theme install https://github.com/Foufou-exe/omarchy-prisme-theme
 ## Turn on the glass
 
 A theme installed from a repository cannot turn blur on. With these two
-Omarchy settings, menus are blurred and windows become see-through. Terminals
-may be see-through without blur.
+Omarchy settings, menus are blurred and windows become see-through.
 
 ```bash
 omarchy hyprland window transparency glassy
@@ -27,6 +27,22 @@ omarchy hyprland corners rounded
 ```
 
 To undo them, open Appearance in the Omarchy menu and pick what you had before.
+
+### Blur the terminals too
+
+Glassy Windows alone does not blur Foot, Omarchy's default terminal: Foot's own
+background has to be see-through as well. Add these lines at the end of
+`~/.config/foot/foot.ini`, then open a new terminal:
+
+```ini
+[colors-dark]
+alpha=0.8
+```
+
+This is a Foot setting, so it applies to every theme, and with Glassy Windows off
+terminals are see-through without blur. After a theme or transparency change,
+terminals that are already open can turn solid again until you reopen them. To
+undo it, remove the two lines.
 
 Tested with Omarchy 4.6.3.
 
