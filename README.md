@@ -16,6 +16,11 @@ not part of the theme.
 omarchy theme install https://github.com/Foufou-exe/omarchy-prisme-theme
 ```
 
+Prefer this address to an install by name (`omarchy theme install prisme`, from
+the theme marketplace). An install by name keeps the palette and the wallpapers
+but not `shell.toml` or `vscode-theme.json`: menus and pop-ups are then solid,
+and VS Code gets colours generated from the palette.
+
 ## Turn on the glass
 
 A theme installed from a repository cannot turn blur on. With these two
